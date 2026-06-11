@@ -1,0 +1,56 @@
+.padre{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, auto);
+    grid-template-areas:"titulo     titulo      titulo"
+                        "menu       contenido   publi"
+                        "pie        pie         pie";
+    gap: 10px;
+    align-items: center;
+    justify-items: center;
+    background-color: antiquewhite;
+}
+.titulo{
+    grid-area: titulo;
+    font-size: 35px;
+}
+.menu{
+    grid-area: menu;
+}
+.contenido{
+    grid-area: contenido;
+}
+.publi{
+    grid-area: publi;
+}
+.pie{
+    grid-area: pie;
+    text-align: center;
+}
+li{
+    list-style-type: none;
+    color: black;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(6, 40px);
+    grid-template-rows: repeat(7, 40px);
+    gap: 2px;
+}
+
+.caja {
+    width: 40px;
+    height: 40px;
+    background-color: #ddd;
+}
+
+.prindido {
+    background-color: yellow;
+}
+.menutit{
+    font-size: 30px;
+}
